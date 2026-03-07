@@ -2,6 +2,7 @@
 fastapi
 uvicorn[standard]
 streamlit
+streamlit-authenticator
 
 # AWS
 boto3
@@ -10,6 +11,7 @@ boto3
 python-jose[cryptography]
 passlib[bcrypt]
 bcrypt
+email-validator
 
 # Utilities
 python-dotenv
@@ -18,3 +20,6 @@ fpdf
 plotly
 pandas
 matplotlib
+pymongo
+dnspython
+youtube-comment-downloader
