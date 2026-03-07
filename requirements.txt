@@ -1,11 +1,20 @@
+# Core
 fastapi
-uvicorn
+uvicorn[standard]
 streamlit
-streamlit-authenticator
+
+# AWS
 boto3
+
+# Auth
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+
+# Utilities
 python-dotenv
-google-generativeai
 requests
 fpdf
 plotly
 pandas
+matplotlib
